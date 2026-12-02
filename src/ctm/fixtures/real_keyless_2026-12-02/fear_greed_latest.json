@@ -1,0 +1,15 @@
+{
+ "data": {
+  "value": 11,
+  "update_time": "2026-12-02T17:38:10.211Z",
+  "value_classification": "Extreme fear"
+ },
+ "status": {
+  "timestamp": "2026-12-02T17:48:12.661Z",
+  "error_code": "0",
+  "error_message": "",
+  "elapsed": 1,
+  "credit_count": 1
+ },
+ "_fixture_note": "FIXTURE: real response recorded 2026-12-02 from the CMC *keyless Public API* (pro-api.coinmarketcap.com/public-api) for development only. Not submission evidence; trimmed (tags removed, list truncated)."
+}

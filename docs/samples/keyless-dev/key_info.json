@@ -1,0 +1,20 @@
+{
+  "label": "keyless",
+  "captured_at_utc": "2026-12-02T17:56:59+00:00",
+  "captured_at_wib": "2026-12-03T00:56:59+07:00",
+  "request": {
+    "method": "GET",
+    "path": "/v1/key/info",
+    "params": {},
+    "headers": {
+      "Accept": "application/json"
+    },
+    "base_url": "https://pro-api.coinmarketcap.com/public-api"
+  },
+  "result": "CMCAuthError",
+  "http_status": 401,
+  "response": {
+    "error": "This API Key is invalid.",
+    "error_code": 1001
+  }
+}

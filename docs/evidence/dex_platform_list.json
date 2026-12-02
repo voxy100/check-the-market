@@ -1,0 +1,96 @@
+{
+  "label": "pro",
+  "captured_at_utc": "2026-12-02T18:11:04+00:00",
+  "captured_at_wib": "2026-12-03T01:11:04+07:00",
+  "request": {
+    "method": "GET",
+    "path": "/v1/dex/platform/list",
+    "params": {},
+    "headers": {
+      "Accept": "application/json",
+      "X-CMC_PRO_API_KEY": "REDACTED"
+    },
+    "base_url": "https://pro-api.coinmarketcap.com"
+  },
+  "result": "ok",
+  "http_status": 200,
+  "response": {
+    "data": [
+      {
+        "id": 14,
+        "n": "BNB Smart Chain (BEP20)",
+        "uf": "https://bscscan.com/token/%s",
+        "dn": "BSC",
+        "txuf": "https://bscscan.com/tx/%s",
+        "v": true,
+        "p": false,
+        "addrUrl": "https://bscscan.com/address/%s",
+        "chId": 56,
+        "puf": "https://bscscan.com/address/%s",
+        "wcId": 7192,
+        "hl": 0,
+        "pltA": "BSC",
+        "na": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "cid": 1839
+      },
+      {
+        "id": 16,
+        "n": "Solana",
+        "uf": "https://solscan.io/token/%s",
+        "dn": "Solana",
+        "txuf": "https://solscan.io/tx/%s",
+        "v": true,
+        "p": false,
+        "addrUrl": "https://solscan.io/account/%s",
+        "chId": -1,
+        "puf": "https://solscan.io/address/%s",
+        "wcId": 16116,
+        "hl": 0,
+        "pltA": "SOL",
+        "na": "So11111111111111111111111111111111111111111",
+        "cid": 5426
+      },
+      {
+        "id": 199,
+        "n": "Base",
+        "uf": "https://basescan.org/token/%s",
+        "dn": "Base",
+        "txuf": "https://basescan.org/tx/%s",
+        "v": true,
+        "p": false,
+        "addrUrl": "https://basescan.org/address/%s",
+        "chId": 8453,
+        "puf": "https://basescan.org/address/%s",
+        "wcId": 2396,
+        "hl": 0,
+        "pltA": "BASE",
+        "cid": 27716
+      },
+      {
+        "id": 1,
+        "n": "Ethereum",
+        "uf": "https://etherscan.io/token/%s",
+        "dn": "Ethereum",
+        "txuf": "https://etherscan.io/tx/%s",
+        "v": true,
+        "p": false,
+        "addrUrl": "https://etherscan.io/address/%s",
+        "chId": 1,
+        "puf": "https://etherscan.io/address/%s",
+        "wcId": 2396,
+        "hl": 0,
+        "pltA": "ETH",
+        "na": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "cid": 1027
+      },
+      "... 245 more items omitted"
+    ],
+    "status": {
+      "timestamp": "2026-12-02T18:11:04.269Z",
+      "error_code": "0",
+      "error_message": "",
+      "elapsed": 22,
+      "credit_count": 1
+    }
+  }
+}

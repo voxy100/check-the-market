@@ -1,0 +1,80 @@
+{
+ "data": {
+  "total": 3,
+  "tks": [
+   {
+    "pltId": 1,
+    "plt": "Ethereum",
+    "plti": 1027,
+    "n": "Pepe",
+    "s": "PEPE",
+    "addr": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+    "pt": "1681483895000",
+    "lt": "1794012179000",
+    "w": "https://www.pepe.vip/",
+    "x": "https://twitter.com/pepecoineth",
+    "l": "https://s2.coinmarketcap.com/static/img/coins/64x64/24478.png",
+    "pu": "0.000003435479292469866925338910619272",
+    "pc24h": -0.0296,
+    "dec": 18,
+    "tsup": "420689899644011.345266333139582774",
+    "fpt": "1740319775000",
+    "fpct": "1681492871000",
+    "v24h": 717437.4376044254,
+    "mc": 1445271438.7782273,
+    "liq": 25177293.799536347,
+    "ts": "1796226779000",
+    "lf": 1,
+    "cid": 24478,
+    "ut24h": "356",
+    "ecs": 0,
+    "ssc": 2.0
+   },
+   {
+    "pltId": 189,
+    "plt": "PulseChain",
+    "plti": 11145,
+    "n": "Pepe",
+    "s": "PEPE",
+    "addr": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+    "w": "",
+    "x": "",
+    "l": "",
+    "pu": "0.0000000015262284987546311944",
+    "pc24h": 0.0,
+    "dec": 18,
+    "tsup": "420688244112341.928267531878050023",
+    "fpct": "1684522135000",
+    "v24h": 0,
+    "mc": 642067.2409786539,
+    "liq": 5321.607566787895,
+    "ts": "1773083225000",
+    "lf": 0,
+    "cid": 0,
+    "ut24h": "0",
+    "ecs": 0,
+    "ssc": 2.0
+   },
+   {
+    "pltId": 246,
+    "plt": "Unichain",
+    "plti": 7083,
+    "n": "Pepe",
+    "s": "PEPE",
+    "addr": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+    "dec": 18,
+    "tsup": "420689899653543.539491332500459246",
+    "ecs": 0,
+    "ssc": 2.0
+   }
+  ]
+ },
+ "status": {
+  "timestamp": "2026-12-02T18:01:41.573Z",
+  "error_code": "0",
+  "error_message": "",
+  "elapsed": 174,
+  "credit_count": 1
+ },
+ "_fixture_note": "FIXTURE: real response recorded 2026-12-02 from the CMC Pro API (Basic-tier key), trimmed (long lists shortened). Used for offline tests/demo only."
+}

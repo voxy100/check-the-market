@@ -1,0 +1,164 @@
+{
+  "label": "pro",
+  "captured_at_utc": "2026-12-02T18:11:03+00:00",
+  "captured_at_wib": "2026-12-03T01:11:03+07:00",
+  "request": {
+    "method": "GET",
+    "path": "/v3/cryptocurrency/quotes/latest",
+    "params": {
+      "id": "1,1027,5426",
+      "convert": "USD",
+      "skip_invalid": "true"
+    },
+    "headers": {
+      "Accept": "application/json",
+      "X-CMC_PRO_API_KEY": "REDACTED"
+    },
+    "base_url": "https://pro-api.coinmarketcap.com"
+  },
+  "result": "ok",
+  "http_status": 200,
+  "response": {
+    "data": [
+      {
+        "id": 1,
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "slug": "bitcoin",
+        "is_active": 1,
+        "infinite_supply": false,
+        "is_fiat": 0,
+        "circulating_supply": 20119925,
+        "total_supply": 20119925,
+        "max_supply": 21000000,
+        "date_added": "2010-07-13T00:00:00.000Z",
+        "num_market_pairs": 12803,
+        "cmc_rank": 1,
+        "last_updated": "2026-12-02T18:10:48.021Z",
+        "tvl_ratio": null,
+        "platform": null,
+        "self_reported_circulating_supply": null,
+        "self_reported_market_cap": null,
+        "minted_market_cap": 1196496559734.14,
+        "quote": [
+          {
+            "id": 2781,
+            "symbol": "USD",
+            "price": 59468.241543352844,
+            "volume_24h": 24011261319.189987,
+            "volume_change_24h": -28.460587289192,
+            "cex_volume_24h": 23988705191.373863,
+            "dex_volume_24h": 22556127.81612854,
+            "percent_change_1h": 0.021090105229,
+            "percent_change_24h": -1.402262899279,
+            "percent_change_7d": -0.44355922831,
+            "percent_change_30d": -23.013487066942,
+            "percent_change_60d": -30.049277438691,
+            "percent_change_90d": -26.890716803543,
+            "market_cap": 1196496559734.1436,
+            "market_cap_dominance": 58.4564,
+            "fully_diluted_market_cap": 1248833072410.41,
+            "minted_market_cap": 1196496559734.14,
+            "tvl": null,
+            "last_updated": "2026-12-02T18:10:02.000Z"
+          }
+        ]
+      },
+      {
+        "id": 1027,
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "is_active": 1,
+        "infinite_supply": true,
+        "is_fiat": 0,
+        "circulating_supply": 122271469.78186399,
+        "total_supply": 122271469.78186399,
+        "max_supply": null,
+        "date_added": "2015-08-07T00:00:00.000Z",
+        "num_market_pairs": 14505,
+        "cmc_rank": 2,
+        "last_updated": "2026-12-02T18:10:57.059Z",
+        "tvl_ratio": null,
+        "platform": null,
+        "self_reported_circulating_supply": null,
+        "self_reported_market_cap": null,
+        "minted_market_cap": 203599507551.41,
+        "quote": [
+          {
+            "id": 2781,
+            "symbol": "USD",
+            "price": 1665.1432089157177,
+            "volume_24h": 8328168682.887915,
+            "volume_change_24h": -33.056846284661,
+            "cex_volume_24h": 8197156129.163631,
+            "dex_volume_24h": 131012553.72428648,
+            "percent_change_1h": 0.019153642816,
+            "percent_change_24h": -0.77203702308,
+            "percent_change_7d": -0.877176350973,
+            "percent_change_30d": -26.429114663316,
+            "percent_change_60d": -38.068916008975,
+            "percent_change_90d": -33.634921439547,
+            "market_cap": 203599507551.41418,
+            "market_cap_dominance": 9.9471,
+            "fully_diluted_market_cap": 203599507551.41,
+            "minted_market_cap": 203599507551.41,
+            "tvl": null,
+            "last_updated": "2026-12-02T18:10:02.000Z"
+          }
+        ]
+      },
+      {
+        "id": 5426,
+        "name": "Solana",
+        "symbol": "SOL",
+        "slug": "solana",
+        "is_active": 1,
+        "infinite_supply": true,
+        "is_fiat": 0,
+        "circulating_supply": 592650202.8414397,
+        "total_supply": 638589404.9562484,
+        "max_supply": null,
+        "date_added": "2020-04-10T00:00:00.000Z",
+        "num_market_pairs": 1194,
+        "cmc_rank": 7,
+        "last_updated": "2026-12-02T18:10:52.156Z",
+        "tvl_ratio": null,
+        "platform": null,
+        "self_reported_circulating_supply": 525236893.3,
+        "self_reported_market_cap": 37848063804.61023,
+        "minted_market_cap": 46016136436.8,
+        "quote": [
+          {
+            "id": 2781,
+            "symbol": "USD",
+            "price": 72.05903524182281,
+            "volume_24h": 2052070264.1833236,
+            "volume_change_24h": -9.491686726008,
+            "cex_volume_24h": 2046909900.6882656,
+            "dex_volume_24h": 5160363.49505845,
+            "percent_change_1h": -0.215364938284,
+            "percent_change_24h": -1.170018006115,
+            "percent_change_7d": 3.58057338243,
+            "percent_change_30d": -22.038274143699,
+            "percent_change_60d": -39.941888984362,
+            "percent_change_90d": -31.437643132613,
+            "market_cap": 42705801852.62474,
+            "market_cap_dominance": 2.0863,
+            "fully_diluted_market_cap": 46016136436.8,
+            "minted_market_cap": 46016136436.8,
+            "tvl": null,
+            "last_updated": "2026-12-02T18:10:02.000Z"
+          }
+        ]
+      }
+    ],
+    "status": {
+      "timestamp": "2026-12-02T18:11:03.688Z",
+      "error_code": "0",
+      "error_message": "",
+      "elapsed": 13,
+      "credit_count": 1
+    }
+  }
+}

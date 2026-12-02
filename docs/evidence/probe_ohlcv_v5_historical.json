@@ -1,0 +1,24 @@
+{
+  "label": "pro",
+  "captured_at_utc": "2026-12-02T18:11:04+00:00",
+  "captured_at_wib": "2026-12-03T01:11:04+07:00",
+  "request": {
+    "method": "GET",
+    "path": "/v5/cryptocurrency/ohlcv/historical",
+    "params": {
+      "id": "1",
+      "count": 3
+    },
+    "headers": {
+      "Accept": "application/json",
+      "X-CMC_PRO_API_KEY": "REDACTED"
+    },
+    "base_url": "https://pro-api.coinmarketcap.com"
+  },
+  "result": "CMCBadRequest",
+  "http_status": 400,
+  "response": {
+    "error": "Missing required parameter.",
+    "error_code": 4002
+  }
+}

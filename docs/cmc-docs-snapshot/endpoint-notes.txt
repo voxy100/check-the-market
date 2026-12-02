@@ -1,0 +1,466 @@
+
+===== /v3/cryptocurrency/listings/latest
+DESC: Returns a paginated list of all active cryptocurrencies with latest market data. The default "market_cap" sort returns cryptocurrency in order of CoinMarketCap's market cap rank (as outlined in [our methodology](https://coinmarketcap.com/methodology/)) but you may configure this call to order by another market ranking field. Use the "convert" option to return market values in multiple fiat and cryptocurrency conversions in the same call.
+
+
+You may sort against any of the following:  
+**market_cap**: CoinMarketCap's market cap rank as outlined in [our methodology](https://coinmarketcap.com/methodology/).  
+**market_cap_strict**: A strict market cap sort (latest trade price x circulating supply).  
+**name**: The cryptocurrency name.  
+**symbol**: The cryptocurrency symbol.  
+**date_added**: Date cryptocurrency was added to the system.  
+**price**: latest average trade price across markets.  
+**circulating_supply**: approximate number of coins currently in circulation.  
+**total_supply**: approximate total amount of coins in existence right now (minus any coins that have been verifiably burned).  
+**max_supply**: our best approximation of the maximum amount of coins that will ever exist in the lifetime of the currency.  
+**num_market_pairs**: number of market pairs across all exchanges trading each currency.  
+**market_cap_by_total_supply_strict**: market cap by total supply.  
+**volume_24h**: rolling 24 hour adjusted trading volume.  
+**volume_7d**: rolling 24 hour adjusted tra
+  PARAM start req=False enum=None def=1 - Optionally offset the start (1-based index) of the paginated list of items to return.
+  PARAM limit req=False enum=None def=100 - Optionally specify the number of results to return. Use this parameter and the \"start\" parameter to determine your own pagination size.
+  PARAM convert req=False enum=None def=None - Optionally calculate market quotes in up to 120 currencies at once by passing a comma-separated list of cryptocurrency or fiat currency symbols. Each additional convert option beyond the first requires an additional call credit. Each conversion is returned in 
+  PARAM convert_id req=False enum=None def=None - Optionally calculate market quotes by CoinMarketCap ID instead of symbol. This option is identical to `convert` outside of ID format. Ex: convert_id=1,2781 would replace convert=BTC,USD in your query. This parameter cannot be used when `convert` is used.
+  PARAM sort req=False enum=None def=market_cap - What field to sort the list of cryptocurrencies by.
+  PARAM sort_dir req=False enum=None def=desc - The direction in which to order cryptocurrencies against the specified sort.
+  PARAM cryptocurrency_type req=False enum=None def=all - The type of cryptocurrency to include.
+  PARAM tag req=False enum=None def=all - The tag of cryptocurrency to include.
+  PARAM aux req=False enum=None def=num_market_pairs,cmc_rank,date_added,tags,platform,max_supply,circulating_supply,total_supply - Optionally specify a comma-separated list of supplemental data fields to return. Pass num_market_pairs,cmc_rank,date_added,tags,platform,max_supply,circulating_supply,total_supply,market_cap_by_total_supply,volume_24h_reported,volume_7d,volume_7d_reported,volu
+RESPONSE:
+data array
+    id integer
+    name string
+    symbol string
+    slug string
+    platform None
+    quote array
+        id integer
+        symbol string
+        price ['number', 'null']
+        volume_24h number
+        cex_volume_24h number
+        dex_volume_24h number
+        volume_24h_reported number
+        volume_7d number
+        volume_7d_reported number
+        volume_30d number
+        volume_30d_reported number
+        volume_change_24h number
+        percent_change_1h number
+        percent_change_24h number
+        percent_change_7d number
+        percent_change_30d number
+        percent_change_60d number
+        percent_change_90d number
+        market_cap ['number', 'null']
+        market_cap_dominance number
+        fully_diluted_market_cap number
+        minted_market_cap number
+        tvl ['number', 'null']
+        market_cap_by_total_supply number
+        last_updated string
+    tags array
+    is_active integer
+    infinite_supply boolean
+    is_market_cap_included_in_calc integer
+    is_fiat integer
+    circulating_supply number
+    total_supply number
+    max_supply ['number', 'null']
+    date_added string
+    num_market_pairs integer
+    cmc_rank integer
+    last_updated string
+    tvl_ratio ['number', 'null']
+    self_reported_circulating_supply ['number', 'null']
+    self_reported_market_cap ['number', 'null']
+    minted_market_cap number
+    unlocked_circulating_supply number
+    unlocked_market_cap number
+status object
+  timestamp string
+  error_code ['integer', 'string']
+  error_message ['string', 'null']
+  elapsed integer
+  credit_count integer
+  notice ['string', 'null']
+  total_count integer
+
+===== /v3/cryptocurrency/quotes/latest
+DESC: Returns the latest market quote for 1 or more cryptocurrencies. Use the "convert" option to return market values in multiple fiat and cryptocurrency conversions in the same call.
+
+**Please note**: This documentation relates to our updated V3 endpoint, which may be incompatible with our V2 versions. Documentation for deprecated endpoints can be found [the deprecated section](/pro-api-reference/deprecated).
+
+
+**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+- Basic
+- Startup
+- Builder
+- Growth
+- Professional
+- Enterprise
+
+<Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/cryptocurrency/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+
+**Cache / Update frequency:** Every 15 to 25 seconds.  
+**Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per \`convert\` option beyond the first.  
+**CMC equivalent pages:** Latest market data pages for specific cryptocurrencies like [coinmarketcap.com/currencies/bitcoin/](https://coinmarketcap.com/currencies/bitcoin/).  
+   
+***NOTE:** Use this endpoint to request the latest quote for specific cryptocurrencies. If you need to request all cryptocurrencies use `/v3/cryptocurren
+  PARAM id req=False enum=None def=None - One or more comma-separated cryptocurrency CoinMarketCap IDs.
+  PARAM slug req=False enum=None def=None - Alternatively pass a comma-separated list of cryptocurrency slugs.
+  PARAM symbol req=False enum=None def=None - Alternatively pass one or more comma-separated cryptocurrency symbols.
+  PARAM convert req=False enum=None def=None - Optionally calculate market quotes in up to 120 currencies at once by passing a comma-separated list of cryptocurrency or fiat currency symbols.
+  PARAM convert_id req=False enum=None def=None - Optionally calculate market quotes by CoinMarketCap ID instead of symbol.
+  PARAM aux req=False enum=None def=None - Optionally specify a comma-separated list of supplemental data fields to return.
+  PARAM skip_invalid req=False enum=None def=None - Pass true to relax request validation rules. When requesting records on multiple cryptocurrencies an error is returned if no match is found for 1 or more requested cryptocurrencies. If set to true, invalid lookups will be skipped allowing valid cryptocurrencie
+RESPONSE:
+data array
+    id integer
+    name string
+    symbol string
+    slug string
+    platform None
+    quote array
+        id integer
+        symbol string
+        price ['number', 'null']
+        volume_24h number
+        cex_volume_24h number
+        dex_volume_24h number
+        volume_24h_reported number
+        volume_7d number
+        volume_7d_reported number
+        volume_30d number
+        volume_30d_reported number
+        volume_change_24h number
+        percent_change_1h number
+        percent_change_24h number
+        percent_change_7d number
+        percent_change_30d number
+        percent_change_60d number
+        percent_change_90d number
+        market_cap ['number', 'null']
+        market_cap_dominance number
+        fully_diluted_market_cap number
+        minted_market_cap number
+        tvl ['number', 'null']
+        market_cap_by_total_supply number
+        last_updated string
+    tags array
+        slug string
+        name string
+        category string
+    is_active integer
+    infinite_supply boolean
+    is_market_cap_included_in_calc integer
+    is_fiat integer
+    circulating_supply number
+    total_supply number
+    max_supply ['number', 'null']
+    date_added string
+    num_market_pairs integer
+    cmc_rank ['integer', 'null']
+    last_updated string
+    tvl_ratio ['number', 'null']
+    self_reported_circulating_supply ['number', 'null']
+    self_reported_market_cap ['number', 'null']
+    unlocked_circulating_supply number
+    unlocked_market_cap number
+    minted_market_cap number
+status object
+  timestamp string
+  error_code ['integer', 'string']
+  error_message ['string', 'null']
+  elapsed integer
+  credit_count integer
+  notice ['string', 'null']
+  total_count integer
+
+===== /v1/cryptocurrency/trending/latest
+DESC: Returns a paginated list of all trending cryptocurrency market data, determined and sorted by CoinMarketCap search volume.
+
+
+
+  **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+  - Startup
+  - Growth
+  - Professional
+  - Enterprise
+
+**Cache / Update frequency:** Every 10 minutes for the list (every 12 hours for the 30d list), and every 15 to 25 seconds for quotes. The default first page (`start=1`, `limit=100`, USD) can be up to 10 minutes old.  
+**Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.  
+**CMC equivalent pages:** Our cryptocurrency Trending page [coinmarketcap.com/trending-cryptocurrencies/](https://coinmarketcap.com/trending-cryptocurrencies/).
+  PARAM start req=None enum=None def=1 - Optionally offset the start (1-based index) of the paginated list of items to return.
+  PARAM limit req=None enum=None def=100 - Optionally specify the number of results to return. Use this parameter and the "start" parameter to determine your own pagination size.
+  PARAM time_period req=None enum=['24h', '30d', '7d'] def=24h - Adjusts the overall window of time for the latest trending coins.
+  PARAM convert req=None enum=None def=None - Optionally calculate market quotes in up to 120 currencies at once by passing a comma-separated list of cryptocurrency or fiat currency symbols. Each additional convert option beyond the first requires an additional call credit. A list of supported fiat option
+  PARAM convert_id req=None enum=None def=None - Optionally calculate market quotes by CoinMarketCap ID instead of symbol. This option is identical to `convert` outside of ID format. Ex: convert_id=1,2781 would replace convert=BTC,USD in your query. This parameter cannot be used when `convert` is used.
+RESPONSE:
+data array
+    id integer
+    name string
+    symbol string
+    slug string
+    cmc_rank integer
+    is_fiat integer
+    self_reported_circulating_supply ['number', 'null']
+    self_reported_market_cap ['number', 'null']
+    is_active integer
+    num_market_pairs integer
+    circulating_supply number
+    total_supply number
+    market_cap_by_total_supply number
+    max_supply ['number', 'null']
+    last_updated string
+    date_added string
+    tags array
+    platform ['object', 'null']
+      id ['integer', 'string']
+      name string
+      symbol string
+      slug string
+      token_address string
+    quote object
+    infinite_supply boolean
+    tvl_ratio ['number', 'null']
+    minted_market_cap number
+status object
+  timestamp string
+  error_code ['integer', 'string']
+  error_message ['string', 'null']
+  elapsed integer
+  credit_count integer
+  notice ['string', 'null']
+  total_count integer
+
+===== /v1/cryptocurrency/trending/gainers-losers
+DESC: Returns a paginated list of all trending cryptocurrencies, determined and sorted by the largest price gains or losses.
+
+
+You may sort against any of the following:  
+**percent_change_24h**: 24 hour trading price percentage change for each currency.
+
+**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+  - Startup
+  - Growth
+  - Professional
+  - Enterprise
+
+**Cache / Update frequency:** Every 60 seconds for the list, and every 15 to 25 seconds for quotes.  
+**Plan credit use:** 1 call credit per 250 cryptocurrencies returned (rounded up) and 1 call credit per `convert` option beyond the first.  
+**CMC equivalent pages:** Our cryptocurrency Gainers & Losers page [coinmarketcap.com/gainers-losers/](https://coinmarketcap.com/gainers-losers/).
+  PARAM start req=None enum=None def=1 - Optionally offset the start (1-based index) of the paginated list of items to return.
+  PARAM limit req=None enum=None def=100 - Optionally specify the number of results to return. Use this parameter and the "start" parameter to determine your own pagination size.
+  PARAM time_period req=None enum=['1h', '24h', '30d', '7d'] def=24h - Adjusts the overall window of time for the biggest gainers and losers.
+  PARAM convert req=None enum=None def=None - Optionally calculate market quotes in up to 120 currencies at once by passing a comma-separated list of cryptocurrency or fiat currency symbols. Each additional convert option beyond the first requires an additional call credit. A list of supported fiat option
+  PARAM convert_id req=None enum=None def=None - Optionally calculate market quotes by CoinMarketCap ID instead of symbol. This option is identical to `convert` outside of ID format. Ex: convert_id=1,2781 would replace convert=BTC,USD in your query. This parameter cannot be used when `convert` is used.
+  PARAM sort req=None enum=['percent_change_24h'] def=percent_change_24h - What field to sort the list of cryptocurrencies by.
+  PARAM sort_dir req=None enum=['asc', 'desc'] def=None - The direction in which to order cryptocurrencies against the specified sort.
+RESPONSE:
+data array
+    id integer
+    name string
+    symbol string
+    slug string
+    cmc_rank ['integer', 'null']
+    num_market_pairs integer
+    circulating_supply number
+    total_supply number
+    market_cap_by_total_supply number
+    max_supply ['number', 'null']
+    last_updated string
+    date_added string
+    tags array
+    platform ['object', 'null']
+      id ['integer', 'string']
+      name string
+      symbol string
+      slug string
+      token_address string
+    quote object
+    is_active integer
+    infinite_supply boolean
+    is_fiat integer
+    tvl_ratio ['number', 'null']
+    self_reported_circulating_supply ['number', 'null']
+    self_reported_market_cap ['number', 'null']
+    minted_market_cap number
+status object
+  timestamp string
+  error_code ['integer', 'string']
+  error_message ['string', 'null']
+  elapsed integer
+  credit_count integer
+  notice ['string', 'null']
+  total_count integer
+
+===== /v3/fear-and-greed/latest
+DESC: Returns the lastest CMC Crypto Fear and Greed value. 		
+
+
+ 
+  **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+  - Basic
+  - Startup
+  - Builder
+  - Growth
+  - Professional
+  - Enterprise
+
+<Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v3/fear-and-greed/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+
+**Cache / Update frequency:**  Every 15 minutes.     
+**Plan credit use:** 1 call credit per request.  
+**CMC equivalent pages:** Our CMC Crypto Fear and Greed Index card on https://coinmarketcap.com/charts/.
+RESPONSE:
+data object
+  value integer
+  value_classification string
+  update_time string
+status object
+  timestamp string
+  error_code ['integer', 'string']
+  error_message ['string', 'null']
+  elapsed integer
+  credit_count integer
+  notice ['string', 'null']
+  total_count integer
+
+===== /v1/global-metrics/quotes/latest
+DESC: Returns the latest global cryptocurrency market metrics. Use the "convert" option to return market values in multiple fiat and cryptocurrency conversions in the same call.
+
+**This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+- Basic
+- Builder
+- Startup
+- Growth
+- Professional
+- Enterprise
+
+<Callout type="tip" title="Available with no API key">Call this endpoint keyless - no API key, no signup. Prefix the path with `/public-api`: `https://pro-api.coinmarketcap.com/public-api/v1/global-metrics/quotes/latest`. See the [Keyless Public API](https://coinmarketcap.com/api/documentation/pro-api-reference/keyless-public-api) for the full list, rate limits, and examples.</Callout>
+
+**Cache / Update frequency:** Every 5 minute.   
+**Plan credit use:** 1 call credit per call and 1 call credit per `convert` option beyond the first.   
+**CMC equivalent pages:** The latest aggregate global market stats ticker across all CMC pages like [coinmarketcap.com](https://coinmarketcap.com/).  
+  PARAM convert req=None enum=None def=None - Optionally calculate market quotes in up to 120 currencies at once by passing a comma-separated list of cryptocurrency or fiat currency symbols. Each additional convert option beyond the first requires an additional call credit. A list of supported fiat option
+  PARAM convert_id req=None enum=None def=None - Optionally calculate market quotes by CoinMarketCap ID instead of symbol. This option is identical to `convert` outside of ID format. Ex: convert_id=1,2781 would replace convert=BTC,USD in your query. This parameter cannot be used when `convert` is used.
+RESPONSE:
+data object
+  btc_dominance number
+  eth_dominance number
+  active_cryptocurrencies number
+  total_cryptocurrencies number
+  active_market_pairs number
+  active_exchanges number
+  total_exchanges number
+  last_updated string
+  quote object
+  eth_dominance_yesterday number
+  btc_dominance_yesterday number
+  eth_dominance_24h_percentage_change number
+  btc_dominance_24h_percentage_change number
+  defi_volume_24h number
+  defi_volume_24h_reported number
+  defi_market_cap number
+  defi_24h_percentage_change number
+  stablecoin_volume_24h number
+  stablecoin_volume_24h_reported number
+  stablecoin_market_cap number
+  stablecoin_24h_percentage_change number
+  derivatives_volume_24h number
+  derivatives_volume_24h_reported number
+  derivatives_24h_percentage_change number
+  total_crypto_dex_currencies integer
+  today_incremental_crypto_number integer
+  past_24h_incremental_crypto_number integer
+  past_7d_incremental_crypto_number integer
+  past_30d_incremental_crypto_number integer
+  tracked_yearly_number object
+    maxIncrementalNumber integer
+    minIncrementalNumber integer
+    maxIncrementalDate string
+    minIncrementalDate string
+status object
+  timestamp string
+  error_code ['integer', 'string']
+  error_message ['string', 'null']
+  elapsed integer
+  credit_count integer
+  notice ['string', 'null']
+  total_count integer
+
+===== /v1/community/trending/token
+DESC: Returns the latest trending tokens from the CMC Community.
+
+  
+  **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+  - Growth
+  - Professional
+  - Enterprise
+
+**Cache / Update frequency:** One Minute
+**Plan credit use:** 0 credit
+  PARAM limit req=None enum=None def=5 - Optionally specify the number of results to return.
+RESPONSE:
+data array
+    rank number
+    id integer
+    name string
+    symbol string
+    slug string
+    cmc_rank integer
+status object
+  timestamp string
+  error_code ['integer', 'string']
+  error_message ['string', 'null']
+  elapsed integer
+  credit_count integer
+  notice ['string', 'null']
+  total_count integer
+
+===== /v1/cryptocurrency/map
+DESC: Returns a mapping of all cryptocurrencies to unique CoinMarketCap `id`s. Per our [Best practices](/guides/best-practices) we recommend utilizing CMC ID instead of cryptocurrency symbols to securely identify cryptocurrencies with our other endpoints and in your own application logic.  Each cryptocurrency returned includes typical identifiers such as `name`, `symbol`, and `token_address` for flexible mapping to `id`.   
+  
+  By default this endpoint returns cryptocurrencies that have actively tracked markets on supported exchanges. You may receive a map of all inactive cryptocurrencies by passing `listing_status=inactive`. You may also receive a map of registered cryptocurrency projects that are listed but do not yet meet methodology requirements to have tracked markets via `listing_status=untracked`. Please review our <a target="_blank" href="https://coinmarketcap.com/methodology/">methodology documentation</a> for additional details on listing states. 
+    
+  Cryptocurrencies returned include `first_historical_data` and `last_historical_data` timestamps to conveniently reference historical date ranges available to query with historical time-series data endpoints. You may also use the `aux` parameter to only include properties you require to slim down the payload if calling this endpoint frequently. 
+
+  **This endpoint is available on the following [API plans](https://coinmarketcap.com/api/pricing/):**
+  - Basic
+  - Builder
+  - Startup
+  - Growth
+  - Professional
+  - Enterpris
+  PARAM listing_status req=None enum=None def=active - Only active cryptocurrencies are returned by default. Pass `inactive` to get a list of cryptocurrencies that are no longer active. Pass `untracked` to get a list of cryptocurrencies that are listed but do not yet meet methodology requirements to have tracked m
+  PARAM start req=None enum=None def=1 - Optionally offset the start (1-based index) of the paginated list of items to return.
+  PARAM limit req=None enum=None def=None - Optionally specify the number of results to return. Use this parameter and the "start" parameter to determine your own pagination size.
+  PARAM sort req=None enum=['cmc_rank', 'id'] def=id - What field to sort the list of cryptocurrencies by.
+  PARAM symbol req=None enum=None def=None - Optionally pass a comma-separated list of cryptocurrency symbols to return CoinMarketCap IDs for. If this option is passed, other options will be ignored.
+  PARAM aux req=None enum=None def=platform,first_historical_data,last_historical_data,is_active - Optionally specify a comma-separated list of supplemental data fields to return. Pass `platform,first_historical_data,last_historical_data,is_active,status` to include all auxiliary fields.
+RESPONSE:
+data array
+    id integer
+    rank number
+    name string
+    symbol string
+    slug string
+    is_active integer
+    status string
+    first_historical_data string
+    last_historical_data string
+    platform ['object', 'null']
+      id ['integer', 'string']
+      name string
+      symbol string
+      slug string
+      token_address string
+status object
+  timestamp string
+  error_code ['integer', 'string']
+  error_message ['string', 'null']
+  elapsed integer
+  credit_count integer
+  notice ['string', 'null']
+  total_count integer

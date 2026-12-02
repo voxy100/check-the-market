@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.db
+data/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+# raw evidence captures may contain account details; only the redacted files are committed
+docs/evidence/raw/
+logs
+*.log

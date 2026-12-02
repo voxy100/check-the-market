@@ -1,0 +1,45 @@
+{
+  "label": "keyless",
+  "captured_at_utc": "2026-12-02T17:57:00+00:00",
+  "captured_at_wib": "2026-12-03T00:57:00+07:00",
+  "request": {
+    "method": "GET",
+    "path": "/v2/tools/price-conversion",
+    "params": {
+      "amount": 1000000,
+      "symbol": "IDR",
+      "convert": "BTC"
+    },
+    "headers": {
+      "Accept": "application/json"
+    },
+    "base_url": "https://pro-api.coinmarketcap.com/public-api"
+  },
+  "result": "ok",
+  "http_status": 200,
+  "response": {
+    "data": [
+      {
+        "id": 2794,
+        "symbol": "IDR",
+        "name": "Indonesian Rupiah",
+        "amount": 1000000,
+        "quote": {
+          "BTC": {
+            "price": 0.00091283319322547,
+            "last_updated": "2026-12-02T17:56:57.037Z"
+          }
+        },
+        "last_updated": "2026-12-02T17:56:02.000Z"
+      }
+    ],
+    "status": {
+      "timestamp": "2026-12-02T17:57:01.002Z",
+      "error_code": 0,
+      "error_message": null,
+      "elapsed": 3,
+      "credit_count": 1,
+      "notice": null
+    }
+  }
+}

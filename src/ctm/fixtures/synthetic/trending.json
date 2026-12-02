@@ -1,0 +1,69 @@
+{
+ "data": [
+  {
+   "id": 21,
+   "name": "Trend One",
+   "symbol": "TRN1",
+   "slug": "trend one",
+   "cmc_rank": 50,
+   "last_updated": "2026-12-02T17:40:00.000Z",
+   "quote": {
+    "USD": {
+     "price": 2.5,
+     "volume_24h": 300000000.0,
+     "percent_change_1h": 0.1,
+     "percent_change_24h": 5.5,
+     "percent_change_7d": 8.0,
+     "market_cap": 2000000000.0,
+     "last_updated": "2026-12-02T17:40:00.000Z"
+    }
+   }
+  },
+  {
+   "id": 22,
+   "name": "Trend Two",
+   "symbol": "TRN2",
+   "slug": "trend two",
+   "cmc_rank": 75,
+   "last_updated": "2026-12-02T17:40:00.000Z",
+   "quote": {
+    "USD": {
+     "price": 0.33,
+     "volume_24h": 100000000.0,
+     "percent_change_1h": 0.1,
+     "percent_change_24h": -2.5,
+     "percent_change_7d": 1.0,
+     "market_cap": 900000000.0,
+     "last_updated": "2026-12-02T17:40:00.000Z"
+    }
+   }
+  },
+  {
+   "id": 23,
+   "name": "Trend Three",
+   "symbol": "TRN3",
+   "slug": "trend three",
+   "cmc_rank": 150,
+   "last_updated": "2026-12-02T17:40:00.000Z",
+   "quote": {
+    "USD": {
+     "price": 12.0,
+     "volume_24h": 60000000.0,
+     "percent_change_1h": 0.1,
+     "percent_change_24h": 9.9,
+     "percent_change_7d": 12.5,
+     "market_cap": 400000000.0,
+     "last_updated": "2026-12-02T17:40:00.000Z"
+    }
+   }
+  }
+ ],
+ "status": {
+  "timestamp": "2026-12-02T17:50:00.000Z",
+  "error_code": 0,
+  "error_message": null,
+  "elapsed": 5,
+  "credit_count": 1
+ },
+ "_fixture_note": "FIXTURE (SYNTHETIC): hand-written to match the documented v1 response schema in docs/cmc-docs-snapshot/openapi.json. NOT a real API response; the numbers are made up and only exercise the parser."
+}

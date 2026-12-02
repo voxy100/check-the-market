@@ -1,0 +1,30 @@
+{
+  "label": "keyless",
+  "captured_at_utc": "2026-12-02T17:57:00+00:00",
+  "captured_at_wib": "2026-12-03T00:57:00+07:00",
+  "request": {
+    "method": "GET",
+    "path": "/v3/fear-and-greed/latest",
+    "params": {},
+    "headers": {
+      "Accept": "application/json"
+    },
+    "base_url": "https://pro-api.coinmarketcap.com/public-api"
+  },
+  "result": "ok",
+  "http_status": 200,
+  "response": {
+    "data": {
+      "value": 11,
+      "update_time": "2026-12-02T17:53:10.023Z",
+      "value_classification": "Extreme fear"
+    },
+    "status": {
+      "timestamp": "2026-12-02T17:57:00.932Z",
+      "error_code": "0",
+      "error_message": "",
+      "elapsed": 2,
+      "credit_count": 1
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "label": "pro",
+  "captured_at_utc": "2026-12-02T18:11:04+00:00",
+  "captured_at_wib": "2026-12-03T01:11:04+07:00",
+  "request": {
+    "method": "GET",
+    "path": "/v1/dex/security/detail",
+    "params": {
+      "platformName": "ethereum",
+      "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933"
+    },
+    "headers": {
+      "Accept": "application/json",
+      "X-CMC_PRO_API_KEY": "REDACTED"
+    },
+    "base_url": "https://pro-api.coinmarketcap.com"
+  },
+  "result": "ok",
+  "http_status": 200,
+  "response": {
+    "data": [
+      {
+        "platformName": "Ethereum",
+        "platformId": 1,
+        "tokenContractAddress": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+        "securityLevel": "safe",
+        "categoryLevel": "safe",
+        "extra": {
+          "buyTax": "0",
+          "sellTax": "0",
+          "source": "BINANCE"
+        },
+        "securityItems": [
+          {
+            "code": "Whitelist Restrictions Not Found",
+            "riskCode": "whitelist_function",
+            "riskyLevel": "g",
+            "isHit": false,
+            "order": 1,
+            "des": "Whitelist restrictions allow the contract to restrict users' transactions by excluding their address from the whitelist.",
+            "groupId": "CONTRACT_RISK"
+          },
+          {
+            "code": "Cooling-Off Restrictions Not Found",
+            "riskCode": "cooldown_function",
+            "riskyLevel": "g",
+            "isHit": false,
+            "order": 2,
+            "des": "Cooling-off period means that users may not be able to buy or sell the token in a certain period of time.",
+            "groupId": "CONTRACT_RISK"
+          },
+          {
+            "code": "Blacklist Restrictions Found",
+            "riskCode": "blacklist_function",
+            "riskyLevel": "y",
+            "isHit": true,
+            "order": 3,
+            "des": "Blacklist restrictions allow the contract to restrict users' transactions by blacklisting their addresses.",
+            "groupId": "CONTRACT_RISK"
+          },
+          {
+            "code": "Trading Suspension Function Not Found",
+            "riskCode": "pausable_transfer",
+            "riskyLevel": "g",
+            "isHit": false,
+            "order": 4,
+            "des": "According to the token rules, trading may be paused via smart contracts, preventing on-chain buys or sells.",
+            "groupId": "CONTRACT_RISK"
+          },
+          "... 12 more items omitted"
+        ],
+        "evmDisplay": {
+          "honeypotStatus": "Unknown",
+          "unverifiedContractStatus": "No",
+          "rugPullStatus": "Unknown",
+          "fakeTokenStatus": "Unknown"
+        }
+      }
+    ],
+    "status": {
+      "timestamp": "2026-12-02T18:11:04.690Z",
+      "error_code": "0",
+      "error_message": "",
+      "elapsed": 187,
+      "credit_count": 1
+    }
+  }
+}

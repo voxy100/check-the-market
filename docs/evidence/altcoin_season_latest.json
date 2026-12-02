@@ -1,0 +1,36 @@
+{
+  "label": "pro",
+  "captured_at_utc": "2026-12-02T18:11:03+00:00",
+  "captured_at_wib": "2026-12-03T01:11:03+07:00",
+  "request": {
+    "method": "GET",
+    "path": "/v1/altcoin-season-index/latest",
+    "params": {},
+    "headers": {
+      "Accept": "application/json",
+      "X-CMC_PRO_API_KEY": "REDACTED"
+    },
+    "base_url": "https://pro-api.coinmarketcap.com"
+  },
+  "result": "ok",
+  "http_status": 200,
+  "response": {
+    "data": {
+      "altcoin_index": 62,
+      "altcoin_marketcap": 850823492203.96,
+      "snapshot_time": "2026-12-02T18:02:52Z",
+      "yearly_high": 64,
+      "yearly_high_date": "2026-09-27",
+      "yearly_low": 14,
+      "yearly_low_date": "2025-12-19"
+    },
+    "status": {
+      "timestamp": "2026-12-02T18:11:03.942Z",
+      "error_code": 0,
+      "error_message": null,
+      "elapsed": 6,
+      "credit_count": 1,
+      "notice": null
+    }
+  }
+}

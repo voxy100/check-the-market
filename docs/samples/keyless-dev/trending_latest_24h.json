@@ -1,0 +1,25 @@
+{
+  "label": "keyless",
+  "captured_at_utc": "2026-12-02T17:57:00+00:00",
+  "captured_at_wib": "2026-12-03T00:57:00+07:00",
+  "request": {
+    "method": "GET",
+    "path": "/v1/cryptocurrency/trending/latest",
+    "params": {
+      "start": 1,
+      "limit": 5,
+      "time_period": "24h",
+      "convert": "USD"
+    },
+    "headers": {
+      "Accept": "application/json"
+    },
+    "base_url": "https://pro-api.coinmarketcap.com/public-api"
+  },
+  "result": "CMCPlanError",
+  "http_status": 403,
+  "response": {
+    "error": "An API Key is required for this call.",
+    "error_code": 1005
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "label": "pro",
+  "captured_at_utc": "2026-12-02T18:11:04+00:00",
+  "captured_at_wib": "2026-12-03T01:11:04+07:00",
+  "request": {
+    "method": "GET",
+    "path": "/v1/dex/token",
+    "params": {
+      "platform": "ethereum",
+      "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933"
+    },
+    "headers": {
+      "Accept": "application/json",
+      "X-CMC_PRO_API_KEY": "REDACTED"
+    },
+    "base_url": "https://pro-api.coinmarketcap.com"
+  },
+  "result": "ok",
+  "http_status": 200,
+  "response": {
+    "data": {
+      "n": "Pepe",
+      "sym": "PEPE",
+      "addr": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+      "plt": "Ethereum",
+      "pdex": "Ethereum",
+      "pcid": 1027,
+      "pid": 1,
+      "dec": 18,
+      "crt": "0xfbfeaf0da0f2fde5c66df570133ae35f3eb58c9a",
+      "own": "0x0000000000000000000000000000000000000000",
+      "web": "https://www.pepe.vip/",
+      "tw": "https://twitter.com/pepecoineth",
+      "tg": "",
+      "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/24478.png",
+      "pubAt": "1681483895000",
+      "lchAt": "1794012179000",
+      "mcap": "1448440508.518570127732972602",
+      "ts": "420689899644011.345266333139582774",
+      "liqUsd": "25289404.473348971212194678",
+      "hld": "0",
+      "p": "0.000003443012322720948263150222128417",
+      "ph24h": "0.000003571309682932367978580840897337",
+      "pl24h": "0.000003404033119918429837146520487921",
+      "pt": "1796235047000",
+      "fpt": "1740319775000",
+      "fpct": "1681492871000",
+      "sts": [
+        {
+          "tp": "5m",
+          "vu": "473.24194926892778447",
+          "txs": "2",
+          "nb": "1",
+          "ns": "1",
+          "bvu": "469.871996854575659663",
+          "svu": "3.369952414352124808",
+          "but": "1",
+          "sut": "1",
+          "pc": -0.0054,
+          "ut": "2"
+        },
+        {
+          "tp": "1h",
+          "vu": "3482.190441653025927532",
+          "txs": "26",
+          "nb": "10",
+          "ns": "16",
+          "bvu": "1144.753980809526164213",
+          "svu": "2337.43646084349976332",
+          "but": "7",
+          "sut": "13",
+          "pc": -0.0094,
+          "ut": "20"
+        },
+        {
+          "tp": "4h",
+          "vu": "95342.50725607764946154",
+          "txs": "161",
+          "nb": "63",
+          "ns": "98",
+          "bvu": "30729.041696114973422036",
+          "svu": "64613.465559962676039505",
+          "but": "27",
+          "sut": "59",
+          "pc": -0.0126,
+          "ut": "81"
+        },
+        {
+          "tp": "24h",
+          "vu": "696157.447061442904196396",
+          "txs": "1609",
+          "nb": "766",
+          "ns": "843",
+          "bvu": "305609.547996352374934407",
+          "svu": "390547.89906509052926199",
+          "but": "169",
+          "sut": "243",
+          "pc": -0.0251,
+          "ut": "350"
+        },
+        "... 1 more items omitted"
+      ],
+      "pls": [
+        {
+          "addr": "0xa43fe16908251ee70ef74718545e4fe6c5ccec9f",
+          "v24": "577065.322226429260475319",
+          "pubAt": "1681492871000",
+          "t0": {
+            "addr": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+            "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/24478.png",
+            "n": "Pepe",
+            "sym": "PEPE",
+            "liq": "3300310540559.601118705699095691",
+            "liqUsd": "11424488.940690951064455527"
+          },
+          "t1": {
+            "addr": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+            "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+            "n": "Wrapped Ether",
+            "sym": "WETH",
+            "liq": "6840.498057668455683128",
+            "liqUsd": "11390685.345865732786921823"
+          },
+          "bidx": 0,
+          "exid": 1069,
+          "exn": "Uniswap v2",
+          "liqUsd": "22815174.286556683851377349",
+          "fa": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+          "mi": false
+        },
+        {
+          "addr": "0x11950d141ecb863f01007add7d1a342041227b58",
+          "v24": "75296.102607564182325527",
+          "pubAt": "1681942955000",
+          "t0": {
+            "addr": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+            "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/24478.png",
+            "n": "Pepe",
+            "sym": "PEPE",
+            "liq": "571079021678.172062435533560331",
+            "liqUsd": "1966232.108885369958202102"
+          },
+          "t1": {
+            "addr": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+            "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+            "n": "Wrapped Ether",
+            "sym": "WETH",
+            "liq": "74.883447794901880904",
+            "liqUsd": "124698.743881098419655875"
+          },
+          "bidx": 0,
+          "exid": 1348,
+          "exn": "Uniswap v3 (Ethereum)",
+          "liqUsd": "2090930.852766468377857976",
+          "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+          "mi": false
+        },
+        {
+          "addr": "0xce26223d3a383e41c2315f5e360532bf290c513f",
+          "v24": "8155.589724371682703081",
+          "pubAt": "1792746275000",
+          "t0": {
+            "addr": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+            "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/24478.png",
+            "n": "Pepe",
+            "sym": "PEPE",
+            "liq": "31909098853.715192507489823141",
+            "liqUsd": "110436.860684046751223531"
+          },
+          "t1": {
+            "addr": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+            "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+            "n": "Wrapped Ether",
+            "sym": "WETH",
+            "liq": "20.842099583708891458",
+            "liqUsd": "34760.211157537645199767"
+          },
+          "bidx": 0,
+          "liqUsd": "145197.071841584396423297",
+          "fa": "0xf4fd2e6c5b60c5b365cd1b96dd6245e6d60414c2",
+          "mi": false
+        }
+      ],
+      "turl": "https://app.uniswap.org/#/swap?outputCurrency=0x6982508145454ce325ddbe47a25d4ec3d2311933",
+      "nps": "10",
+      "rl": "safe",
+      "lf": 1,
+      "cid": 24478,
+      "lmc": "1425662578.384120355497643518",
+      "lsmc": "1425662578.384120355497643518",
+      "ltcs": "413772343402507.74630646569496",
+      "ltda": "1681712288000",
+      "cexs": [
+        {
+          "id": 33490,
+          "slug": "coinbase-derivatives-exchange",
+          "n": "Coinbase Derivatives Exchange",
+          "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/33490.png",
+          "wst": "https://www.coinbase.com/derivatives",
+          "cat": [
+            "DERIVATIVES"
+          ]
+        },
+        {
+          "id": 7845,
+          "slug": "coincall",
+          "n": "Coincall",
+          "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/7845.png",
+          "wst": "https://www.coincall.com/",
+          "cat": [
+            "DERIVATIVES"
+          ]
+        },
+        {
+          "id": 270,
+          "slug": "binance",
+          "n": "Binance",
+          "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/270.png",
+          "wst": "https://www.binance.com/",
+          "cat": [
+            "SPOT",
+            "DERIVATIVES"
+          ]
+        },
+        {
+          "id": 89,
+          "slug": "coinbase-exchange",
+          "n": "Coinbase Exchange",
+          "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/89.png",
+          "wst": "https://coinbase.com",
+          "cat": [
+            "SPOT"
+          ]
+        },
+        "... 130 more items omitted"
+      ],
+      "ecs": 0,
+      "la": 0
+    },
+    "status": {
+      "timestamp": "2026-12-02T18:11:04.484Z",
+      "error_code": "0",
+      "error_message": "",
+      "elapsed": 190,
+      "credit_count": 1
+    }
+  }
+}

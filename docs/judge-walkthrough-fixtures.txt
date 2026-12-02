@@ -1,0 +1,261 @@
+
+>>> apa yang lagi naik hari ini?
+🧪 DEMO: data rekaman (fixture), bukan harga live.
+
+🚀 Lagi naik paling kenceng (24 jam)
+1. ALPH 🟢 +31,50% — Rp22.999 • $1,25
+2. BETA 🟢 +22,10% — Rp774,61 • $0,0421
+
+Waspada pump & dump, koin kecil bisa balik arah cepat.
+⚠️ NFA/DYOR. Bukan saran investasi.
+Data: CoinMarketCap • 3 Des 2026 00:40 WIB
+
+>>> harga BTC berapa?
+🧪 DEMO: data rekaman (fixture), bukan harga live.
+
+Bitcoin (BTC) #1
+💰 Rp1.093.496.837 • $59.461,46
+1j 🔴 -0,36% | 24j 🔴 -1,91% | 7h 🔴 -0,20%
+ℹ️ Ada 13 token lain bersimbol BTC di CMC (bisa jadi tiruan). Ini yang asli: peringkat #1.
+⚠️ NFA/DYOR. Bukan saran investasi.
+Data: CoinMarketCap • 3 Des 2026 00:48 WIB
+
+>>> kenapa SOL turun?
+🧪 DEMO: data rekaman (fixture), bukan harga live.
+
+🔍 Kenapa SOL turun? (24 jam terakhir)
+$73,05 → $72,07 (🔴 -1,34%) • 2 Des 2026 01:05 WIB s/d 3 Des 2026 01:05 WIB
+Tertinggi $73,76 (02:05 WIB) • Terendah $72,07 (01:05 WIB)
+Gerakan 1 jam terbesar: 🟢 +1,53% sampai 2 Des 2026 15:05 WIB
+
+• Dibanding BTC: gerakannya searah & mirip BTC (🔴 -1,52%), jadi lebih banyak ikut pasar.
+• Total market cap kripto vs kemarin: 🔴 -1,56%.
+• Volume 24j turun 9,1% dibanding 24 jam lalu.
+• Konteks lebih panjang: 7 hari 🟢 +3,77%, 30 hari 🔴 -21,81%.
+
+Penyebab pasti (berita, listing, aksi whale) nggak ada di data CMC, jadi nggak aku tebak. Cek sumber resmi proyeknya.
+⚠️ NFA/DYOR. Bukan saran investasi.
+Data: CoinMarketCap • 3 Des 2026 01:05 WIB
+
+>>> gimana sentimen pasar?
+🧪 DEMO: data rekaman (fixture), bukan harga live.
+
+🧭 Sentimen pasar kripto
+Fear & Greed: 11/100 — Ketakutan Ekstrem
+Total market cap: $2,05 triliun (🔴 -1,56% vs kemarin)
+Volume 24j: $59,31 miliar
+Dominasi BTC: 58,4% | ETH 10,0%
+Altcoin Season Index: 62/100
+⚠️ NFA/DYOR. Bukan saran investasi.
+Data: CoinMarketCap • 3 Des 2026 00:46 WIB
+
+>>> coin apa yang baru trending?
+🧪 DEMO: data rekaman (fixture), bukan harga live.
+
+🔥 Lagi trending di CoinMarketCap (24 jam)
+1. TRN1 (Trend One) Rp45.998 • $2,50 🟢 +5,50%
+2. TRN2 (Trend Two) Rp6.072 • $0,33 🔴 -2,50%
+3. TRN3 (Trend Three) Rp220.790 • $12,00 🟢 +9,90%
+
+Trending = banyak dicari, bukan berarti bagus. Cek proyeknya dulu.
+⚠️ NFA/DYOR. Bukan saran investasi.
+Data: CoinMarketCap • 3 Des 2026 00:40 WIB
+
+>>> bandingkan ETH dan SOL
+🧪 DEMO: data rekaman (fixture), bukan harga live.
+
+⚖️ ETH vs SOL
+ETH #2
+  Harga: Rp30.653.809 • $1.666,95
+  24j 🔴 -1,27% | 7h 🔴 -0,41% | 30h 🔴 -25,70%
+  Market cap: $203,82 miliar | Vol 24j: $8,50 miliar
+SOL #7
+  Harga: Rp1.327.123 • $72,13
+  24j 🔴 -1,64% | 7h 🟢 +4,31% | 30h 🔴 -21,71%
+  Market cap: $42,75 miliar | Vol 24j: $2,07 miliar
+Performa: 24 jam: ETH lebih kuat • 7 hari: SOL lebih kuat • 30 hari: SOL lebih kuat
+⚠️ NFA/DYOR. Bukan saran investasi.
+Data: CoinMarketCap • 3 Des 2026 00:48 WIB
+
+>>> top 10 market cap
+🧪 DEMO: data rekaman (fixture), bukan harga live.
+
+🏆 Top 10 market cap
+1. BTC Rp1.093.496.837 • $59.461,46 (-1,91% 24j)
+2. ETH Rp30.653.809 • $1.666,95 (-1,27% 24j)
+3. USDT Rp18.376 • $0,9987 (-0,03% 24j)
+4. BNB Rp10.364.376 • $563,31 (+0,15% 24j)
+5. USDC Rp18.396 • $0,9998 (0,00% 24j)
+6. XRP Rp17.234 • $0,9367 (-1,95% 24j)
+7. SOL Rp1.327.123 • $72,13 (-1,64% 24j)
+8. TRX Rp5.354 • $0,291 (+0,63% 24j)
+9. HYPE Rp1.222.058 • $66,42 (-3,87% 24j)
+10. ZEC Rp14.506.815 • $788,45 (-8,21% 24j)
+⚠️ NFA/DYOR. Bukan saran investasi.
+Data: CoinMarketCap • 3 Des 2026 00:48 WIB
+% perubahan dihitung dalam USD
+
+>>> 500rb dapat berapa SOL?
+🧪 DEMO: data rekaman (fixture), bukan harga live.
+
+💱 Rp500.000 ≈ 0,37675488 SOL
+⚠️ NFA/DYOR. Bukan saran investasi.
+Data: CoinMarketCap • 3 Des 2026 00:49 WIB
+
+>>> aman nggak token PEPE?
+🧪 DEMO: data rekaman (fixture), bukan harga live.
+
+🔎 Cek Token: Pepe (PEPE) — Ethereum
+Kontrak: 0x6982…1933
+Level scanner CMC: ✅ safe (sumber: BINANCE)
+Pajak beli/jual: 0% / 0%
+Honeypot: belum ada data
+Kontrak belum terverifikasi: tidak terdeteksi
+Rug pull: belum ada data
+Token palsu: belum ada data
+Temuan (1 dari 16 pengecekan):
+🟡 Kontrak bisa memblokir (blacklist) alamat tertentu
+Likuiditas: $25,23 juta | Market cap: $1,46 miliar
+Umur token: 3 tahun 7 bulan (publish 14 Apr 2023)
+Kepemilikan kontrak: sudah dilepas (renounced)
+Listing di CEX: Coinbase Derivatives Exchange, Coincall, Binance +5 lagi
+
+⚠️ Ada 5 token bersimbol PEPE di hasil pencarian (beda chain/kontrak). Yang dicek di atas = likuiditas terdalam. Pastikan alamat kontraknya sama dengan yang kamu mau beli.
+Kandidat lain:
+• Pepe (PEPE) — Solana PEPEqn…X55m, likuiditas $259.613,87
+• PePe (PePe) — TRON TMacq4…Tkvi, likuiditas $195.658,75
+• Pepe (Pepe) — Solana B5WTLa…2R6B, likuiditas $204.754,15
+
+Scanner = alat bantu, bukan jaminan aman. Rug pull bisa terjadi kapan saja. Jangan klik link klaim/airdrop dari DM.
+⚠️ NFA/DYOR. Bukan saran investasi.
+Data: CoinMarketCap
+
+>>> /cek 0x6982508145454ce325ddbe47a25d4ec3d2311933
+🧪 DEMO: data rekaman (fixture), bukan harga live.
+
+🔎 Cek Token: Pepe (PEPE) — Ethereum
+Kontrak: 0x6982…1933
+Level scanner CMC: ✅ safe (sumber: BINANCE)
+Pajak beli/jual: 0% / 0%
+Honeypot: belum ada data
+Kontrak belum terverifikasi: tidak terdeteksi
+Rug pull: belum ada data
+Token palsu: belum ada data
+Temuan (1 dari 16 pengecekan):
+🟡 Kontrak bisa memblokir (blacklist) alamat tertentu
+Likuiditas: $25,23 juta | Market cap: $1,46 miliar
+Umur token: 3 tahun 7 bulan (publish 14 Apr 2023)
+Kepemilikan kontrak: sudah dilepas (renounced)
+Listing di CEX: Coinbase Derivatives Exchange, Coincall, Binance +5 lagi
+
+⚠️ Alamat yang sama juga muncul di chain lain: PulseChain, Unichain. Itu token berbeda (bisa tiruan). Pastikan chain-nya benar sebelum beli.
+
+Scanner = alat bantu, bukan jaminan aman. Rug pull bisa terjadi kapan saja. Jangan klik link klaim/airdrop dari DM.
+⚠️ NFA/DYOR. Bukan saran investasi.
+Data: CoinMarketCap
+
+>>> /brief
+🧪 DEMO: data rekaman (fixture), bukan harga live.
+
+🌅 Pasar Pagi
+BTC Rp1.093.496.837 • $59.461,46 (🔴 -1,91% 24j)
+ETH Rp30.653.809 • $1.666,95 (🔴 -1,27% 24j)
+Fear & Greed: 11/100 — Ketakutan Ekstrem
+Dominasi BTC: 58,4% | Total market cap $2,05 triliun
+Paling naik 24j: ALPH +31,50%, BETA +22,10%
+Ada token yang mau dibeli? Cek dulu: /cek NAMA_ATAU_KONTRAK
+⚠️ NFA/DYOR. Bukan saran investasi.
+Data: CoinMarketCap • 3 Des 2026 00:46 WIB
+
+>>> /sumber
+🧪 DEMO: data rekaman (fixture), bukan harga live.
+
+🧾 Struk: request ke CoinMarketCap untuk jawaban terakhir
+1. HTTP 200 • kredit n/a
+   <code>curl -s 'https://pro-api.coinmarketcap.com/v3/cryptocurrency/quotes/latest?id=1%2C1027&convert=USD&skip_invalid=true' -H 'X-CMC_PRO_API_KEY: $CMC_API_KEY'</code>
+2. HTTP 200 • kredit n/a
+   <code>curl -s 'https://pro-api.coinmarketcap.com/v3/cryptocurrency/quotes/latest?id=1%2C1027&convert=IDR&skip_invalid=true' -H 'X-CMC_PRO_API_KEY: $CMC_API_KEY'</code>
+3. HTTP 200 • kredit n/a
+   <code>curl -s 'https://pro-api.coinmarketcap.com/v1/cryptocurrency/trending/gainers-losers?start=1&limit=3&time_period=24h&convert=USD&sort=percent_change_24h&sort_dir=desc' -H 'X-CMC_PRO_API_KEY: $CMC_API_KEY'</code>
+Jalankan curl di atas dengan key kamu sendiri untuk cek angkanya.
+
+>>> what is moving today?
+🧪 DEMO: recorded fixture data, not a live price.
+
+🚀 Biggest gainers (24 hours)
+1. ALPH 🟢 +31,50% — Rp22.999 • $1,25
+2. BETA 🟢 +22,10% — Rp774,61 • $0,0421
+
+Watch out for pump-and-dumps — small coins can reverse quickly.
+⚠️ NFA/DYOR. Not financial advice.
+Data: CoinMarketCap • 3 Dec 2026 00:40 WIB
+
+>>> how much is 2 BTC in IDR?
+🧪 DEMO: recorded fixture data, not a live price.
+
+💱 2 BTC ≈ Rp2.188.087.321
+⚠️ NFA/DYOR. Not financial advice.
+Data: CoinMarketCap • 3 Dec 2026 00:49 WIB
+
+>>> why did SOL drop?
+🧪 DEMO: recorded fixture data, not a live price.
+
+🔍 Why did SOL go down? (last 24 hours)
+$73,05 → $72,07 (🔴 -1,34%) • 2 Dec 2026 01:05 WIB to 3 Dec 2026 01:05 WIB
+High $73,76 (02:05 WIB) • Low $72,07 (01:05 WIB)
+Biggest 1-hour move: 🟢 +1,53% until 2 Dec 2026 15:05 WIB
+
+• Versus BTC: it moved in line with BTC (🔴 -1,52%), so this looks more like a market move.
+• Total crypto market cap vs yesterday: 🔴 -1,56%.
+• 24h volume is down 9,1% compared with 24 hours earlier.
+• Longer context: 7 days 🟢 +3,77%, 30 days 🔴 -21,81%.
+
+The actual cause (news, a listing, whale activity) is not in the CMC data, so I won't guess. Check the project's official sources.
+⚠️ NFA/DYOR. Not financial advice.
+Data: CoinMarketCap • 3 Dec 2026 01:05 WIB
+
+>>> is PEPE safe?
+🧪 DEMO: recorded fixture data, not a live price.
+
+🔎 Token check: Pepe (PEPE) — Ethereum
+Contract: 0x6982…1933
+CMC scanner level: ✅ safe (source: BINANCE)
+Buy/sell tax: 0% / 0%
+Honeypot: no data yet
+Contract not verified: not detected
+Rug pull: no data yet
+Fake token: no data yet
+Findings (1 of 16 checks):
+🟡 The contract can block (blacklist) specific addresses
+Liquidity: $25,23 million | Market cap: $1,46 billion
+Token age: 3 years 7 months (published 14 Apr 2023)
+Contract ownership: renounced
+CEX listings: Coinbase Derivatives Exchange, Coincall, Binance +5 more
+
+⚠️ 5 tokens share the symbol PEPE in the search results (different chain/contract). The one above has the deepest liquidity. Make sure the contract matches the one you intend to buy.
+Other candidates:
+• Pepe (PEPE) — Solana PEPEqn…X55m, liquidity $259.613,87
+• PePe (PePe) — TRON TMacq4…Tkvi, liquidity $195.658,75
+• Pepe (Pepe) — Solana B5WTLa…2R6B, liquidity $204.754,15
+
+The scanner is a helper, not a guarantee of safety. A rug pull can happen at any time. Don't click claim/airdrop links from DMs.
+⚠️ NFA/DYOR. Not financial advice.
+Data: CoinMarketCap
+
+>>> /source
+🧪 DEMO: recorded fixture data, not a live price.
+
+The last answer came from the bot cache — no new request was made to CMC.
+
+>>> /lang en
+✅ Language set to English. I'll reply in English from now on. Switch back: /lang id or /bahasa id.
+
+>>> harga BTC berapa?
+🧪 DEMO: recorded fixture data, not a live price.
+
+Bitcoin (BTC) #1
+💰 Rp1.093.496.837 • $59.461,46
+1h 🔴 -0,36% | 24h 🔴 -1,91% | 7d 🔴 -0,20%
+ℹ️ CMC lists 13 other tokens with the symbol BTC (they may be lookalikes). This is the real one: rank #1.
+⚠️ NFA/DYOR. Not financial advice.
+Data: CoinMarketCap • 3 Dec 2026 00:48 WIB

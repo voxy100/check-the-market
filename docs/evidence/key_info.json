@@ -1,0 +1,48 @@
+{
+  "label": "pro",
+  "captured_at_utc": "2026-12-02T18:11:03+00:00",
+  "captured_at_wib": "2026-12-03T01:11:03+07:00",
+  "request": {
+    "method": "GET",
+    "path": "/v1/key/info",
+    "params": {},
+    "headers": {
+      "Accept": "application/json",
+      "X-CMC_PRO_API_KEY": "REDACTED"
+    },
+    "base_url": "https://pro-api.coinmarketcap.com"
+  },
+  "result": "ok",
+  "http_status": 200,
+  "response": {
+    "data": {
+      "plan": {
+        "credit_limit_monthly": 15000,
+        "credit_limit_monthly_reset": "In 29 days, 5 hours, 48 minutes",
+        "credit_limit_monthly_reset_timestamp": "2027-01-01T00:00:00.000Z",
+        "rate_limit_minute": 50
+      },
+      "usage": {
+        "current_minute": {
+          "requests_made": 0,
+          "requests_left": 50
+        },
+        "current_day": {
+          "credits_used": 152
+        },
+        "current_month": {
+          "credits_used": 152,
+          "credits_left": 14848
+        }
+      }
+    },
+    "status": {
+      "timestamp": "2026-12-02T18:11:03.636Z",
+      "error_code": 0,
+      "error_message": null,
+      "elapsed": 7,
+      "credit_count": 0,
+      "notice": null
+    }
+  }
+}

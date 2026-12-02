@@ -1,0 +1,10 @@
+{
+ "status": {
+  "timestamp": "2026-12-02T17:48:12.400Z",
+  "error_code": "400",
+  "error_message": "Your plan is limited to 1 convert options",
+  "elapsed": 0,
+  "credit_count": 0
+ },
+ "_fixture_note": "FIXTURE: real response recorded 2026-12-02 from the CMC *keyless Public API* (pro-api.coinmarketcap.com/public-api) for development only. Not submission evidence; trimmed (tags removed, list truncated)."
+}

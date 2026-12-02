@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctm"
+version = "0.1.0"
+description = "Check The Market (CTM): bilingual (Indonesian + English) Telegram bot on the CoinMarketCap Pro API"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["requests>=2.31", "python-dotenv>=1.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+ctm = "ctm.cli:main"
+ctm-bot = "ctm.telegram_bot:main"
+# Legacy aliases from the previous project name
+askmarket = "ctm.cli:main"
+askmarket-bot = "ctm.telegram_bot:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.setuptools.package-data]
+ctm = ["fixtures/**/*.json"]

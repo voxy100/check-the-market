@@ -1,0 +1,88 @@
+{
+ "data": [
+  {
+   "id": 11,
+   "name": "Alpha Coin",
+   "symbol": "ALPH",
+   "slug": "alpha coin",
+   "cmc_rank": 120,
+   "last_updated": "2026-12-02T17:40:00.000Z",
+   "quote": {
+    "USD": {
+     "price": 1.25,
+     "volume_24h": 50000000.0,
+     "percent_change_1h": 0.1,
+     "percent_change_24h": 31.5,
+     "percent_change_7d": 40.2,
+     "market_cap": 310000000.0,
+     "last_updated": "2026-12-02T17:40:00.000Z"
+    }
+   }
+  },
+  {
+   "id": 12,
+   "name": "Beta Token",
+   "symbol": "BETA",
+   "slug": "beta token",
+   "cmc_rank": 210,
+   "last_updated": "2026-12-02T17:40:00.000Z",
+   "quote": {
+    "USD": {
+     "price": 0.0421,
+     "volume_24h": 22000000.0,
+     "percent_change_1h": 0.1,
+     "percent_change_24h": 22.1,
+     "percent_change_7d": 10.0,
+     "market_cap": 120000000.0,
+     "last_updated": "2026-12-02T17:40:00.000Z"
+    }
+   }
+  },
+  {
+   "id": 13,
+   "name": "Gamma",
+   "symbol": "GAM",
+   "slug": "gamma",
+   "cmc_rank": 95,
+   "last_updated": "2026-12-02T17:40:00.000Z",
+   "quote": {
+    "USD": {
+     "price": 5.6,
+     "volume_24h": 90000000.0,
+     "percent_change_1h": 0.1,
+     "percent_change_24h": -18.4,
+     "percent_change_7d": -25.0,
+     "market_cap": 600000000.0,
+     "last_updated": "2026-12-02T17:40:00.000Z"
+    }
+   }
+  },
+  {
+   "id": 14,
+   "name": "Delta",
+   "symbol": "DLT",
+   "slug": "delta",
+   "cmc_rank": 300,
+   "last_updated": "2026-12-02T17:40:00.000Z",
+   "quote": {
+    "USD": {
+     "price": 0.0009,
+     "volume_24h": 10000000.0,
+     "percent_change_1h": 0.1,
+     "percent_change_24h": -12.2,
+     "percent_change_7d": 3.3,
+     "market_cap": 90000000.0,
+     "last_updated": "2026-12-02T17:40:00.000Z"
+    }
+   }
+  }
+ ],
+ "status": {
+  "timestamp": "2026-12-02T17:50:00.000Z",
+  "error_code": 0,
+  "error_message": null,
+  "elapsed": 5,
+  "credit_count": 1
+ },
+ "_fixture_note": "FIXTURE (SYNTHETIC): hand-written to match the documented v1 response schema in docs/cmc-docs-snapshot/openapi.json. NOT a real API response; the numbers are made up and only exercise the parser."
+}

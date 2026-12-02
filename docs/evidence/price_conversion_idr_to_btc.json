@@ -1,0 +1,46 @@
+{
+  "label": "pro",
+  "captured_at_utc": "2026-12-02T18:11:04+00:00",
+  "captured_at_wib": "2026-12-03T01:11:04+07:00",
+  "request": {
+    "method": "GET",
+    "path": "/v2/tools/price-conversion",
+    "params": {
+      "amount": 1000000,
+      "symbol": "IDR",
+      "convert": "BTC"
+    },
+    "headers": {
+      "Accept": "application/json",
+      "X-CMC_PRO_API_KEY": "REDACTED"
+    },
+    "base_url": "https://pro-api.coinmarketcap.com"
+  },
+  "result": "ok",
+  "http_status": 200,
+  "response": {
+    "data": [
+      {
+        "id": 2794,
+        "symbol": "IDR",
+        "name": "Indonesian Rupiah",
+        "amount": 1000000,
+        "quote": {
+          "BTC": {
+            "price": 0.0009140869102438775,
+            "last_updated": "2026-12-02T18:10:48.021Z"
+          }
+        },
+        "last_updated": "2026-12-02T18:10:02.000Z"
+      }
+    ],
+    "status": {
+      "timestamp": "2026-12-02T18:11:04.877Z",
+      "error_code": 0,
+      "error_message": null,
+      "elapsed": 4,
+      "credit_count": 1,
+      "notice": null
+    }
+  }
+}

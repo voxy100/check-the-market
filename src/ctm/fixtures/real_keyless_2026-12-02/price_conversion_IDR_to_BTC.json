@@ -1,0 +1,26 @@
+{
+ "data": [
+  {
+   "id": 2794,
+   "symbol": "IDR",
+   "name": "Indonesian Rupiah",
+   "amount": 1000000,
+   "quote": {
+    "BTC": {
+     "price": 0.0009140918128890163,
+     "last_updated": "2026-12-02T17:49:37.041Z"
+    }
+   },
+   "last_updated": "2026-12-02T17:49:02.000Z"
+  }
+ ],
+ "status": {
+  "timestamp": "2026-12-02T17:49:43.071Z",
+  "error_code": 0,
+  "error_message": null,
+  "elapsed": 11,
+  "credit_count": 1,
+  "notice": null
+ },
+ "_fixture_note": "FIXTURE: real response recorded 2026-12-02 from the CMC *keyless Public API* (pro-api.coinmarketcap.com/public-api) for development only. Not submission evidence; trimmed (tags removed, list truncated)."
+}

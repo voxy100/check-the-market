@@ -1,0 +1,23 @@
+{
+  "label": "pro",
+  "captured_at_utc": "2026-12-02T18:11:04+00:00",
+  "captured_at_wib": "2026-12-03T01:11:04+07:00",
+  "request": {
+    "method": "GET",
+    "path": "/v1/cryptocurrency/listings/new",
+    "params": {
+      "limit": 3
+    },
+    "headers": {
+      "Accept": "application/json",
+      "X-CMC_PRO_API_KEY": "REDACTED"
+    },
+    "base_url": "https://pro-api.coinmarketcap.com"
+  },
+  "result": "CMCPlanError",
+  "http_status": 403,
+  "response": {
+    "error": "Your API Key subscription plan doesn't support this endpoint.",
+    "error_code": 1006
+  }
+}
